@@ -22,7 +22,7 @@ src="https://img.shields.io/twitch/status/kiara_ohans?logo=twitchsx&style=for-th
 
 
 
-### Research Publication
+### Research Publication`n`n**Ohanugo Favour Ugochukwu**
 
 **DOI:** [10.13140/RG.2.2.28006.05447](https://doi.org/10.13140/RG.2.2.28006.05447)
 
