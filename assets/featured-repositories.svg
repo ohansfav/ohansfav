@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="330" viewBox="0 0 980 330">
+  <defs><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172033"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+  <rect width="980" height="330" rx="18" fill="#0d1320"/>
+  <text x="32" y="44" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="20" font-weight="700">FEATURED REPOSITORIES</text>
+  <g font-family="Segoe UI,Arial">
+    <g><rect x="32" y="70" width="448" height="112" rx="14" fill="url(#card)" stroke="#334155"/><text x="56" y="106" fill="#22d3ee" font-size="17" font-weight="700">PHP</text><text x="56" y="132" fill="#cbd5e1" font-size="13">Backend development and PHP projects</text><text x="56" y="158" fill="#818cf8" font-size="12">OPEN REPOSITORY →</text></g>
+    <g><rect x="500" y="70" width="448" height="112" rx="14" fill="url(#card)" stroke="#334155"/><text x="524" y="106" fill="#60a5fa" font-size="17" font-weight="700">Projects</text><text x="524" y="132" fill="#cbd5e1" font-size="13">A collection of software experiments</text><text x="524" y="158" fill="#818cf8" font-size="12">EXPLORE PROJECTS →</text></g>
+    <g><rect x="32" y="194" width="448" height="112" rx="14" fill="url(#card)" stroke="#334155"/><text x="56" y="230" fill="#f59e0b" font-size="17" font-weight="700">Java Assignments</text><text x="56" y="256" fill="#cbd5e1" font-size="13">Java coursework and practical solutions</text><text x="56" y="282" fill="#818cf8" font-size="12">VIEW ASSIGNMENTS →</text></g>
+    <g><rect x="500" y="194" width="448" height="112" rx="14" fill="url(#card)" stroke="#334155"/><text x="524" y="230" fill="#a78bfa" font-size="17" font-weight="700">Games</text><text x="524" y="256" fill="#cbd5e1" font-size="13">Interactive games and creative code</text><text x="524" y="282" fill="#818cf8" font-size="12">PLAY &amp; EXPLORE →</text></g>
+  </g>
+</svg>
