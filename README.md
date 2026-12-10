@@ -22,11 +22,13 @@ src="https://img.shields.io/twitch/status/kiara_ohans?logo=twitchsx&style=for-th
 
 
 
-### Research Publication`n`n**Ohanugo Favour Ugochukwu**
+### Research Publication
+
+**Ohanugo Favour Ugochukwu**
 
 **DOI:** [10.13140/RG.2.2.28006.05447](https://doi.org/10.13140/RG.2.2.28006.05447)
 
-[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.28006.05447-blue)](https://doi.org/10.13140/RG.2.2.28006.05447)
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.28006.05447-blue?style=flat-square)](https://doi.org/10.13140/RG.2.2.28006.05447) [![ResearchGate](https://img.shields.io/badge/ResearchGate-View_Publication-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://doi.org/10.13140/RG.2.2.28006.05447)
 
 ### Skills
 
@@ -47,21 +49,11 @@ src="https://img.shields.io/twitch/status/kiara_ohans?logo=twitchsx&style=for-th
 
 ### Badges
 
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/ohansfav"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ohansfav&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="http://www.github.com/ohansfav"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=ohansfav&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
-
-<a href="https://github.com/ohansfav" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ohansfav&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
-
-<b>Top Repositories</b>
-
-<div width="100%" align="center"><a href="https://github.com/ohansfav/php" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=ohansfav&repo=php&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/ohansfav/projects" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=ohansfav&repo=projects&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
-
-<br /><br /><br /><br /><br />
-
-<div width="100%" align="center"><a href="https://github.com/ohansfav/JAVA-ASSIGNMENTS-" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=ohansfav&repo=JAVA-ASSIGNMENTS-&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a><a href="https://github.com/ohansfav/Games" align="right"><img align="right" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=ohansfav&repo=Games&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div>
+<p align='left'>
+<a href='https://github.com/ohansfav'><img src='https://img.shields.io/badge/GitHub-ohansfav-181717?style=for-the-badge&logo=github&logoColor=white' alt='GitHub profile'/></a>
+<a href='https://github.com/ohansfav?tab=repositories'><img src='https://img.shields.io/badge/Repositories-View_All-0891b2?style=for-the-badge&logo=github&logoColor=white' alt='Repositories'/></a>
+<a href='https://doi.org/10.13140/RG.2.2.28006.05447'><img src='https://img.shields.io/badge/ResearchGate-View_Publication-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white' alt='ResearchGate publication'/></a>
+</p>
 
 ### Support Me
 
