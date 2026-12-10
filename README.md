@@ -20,6 +20,16 @@ src="https://img.shields.io/twitter/follow/ohasfav1?logo=twitter&style=for-the-b
 /></a><a href="https://www.twitch.tv/kiara_ohans" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/twitch/status/kiara_ohans?logo=twitchsx&style=for-the-badge&color=0891b2&labelColor=1c1917&label=TWITCH+STATUS" /></a>
 
+
+
+### Research Publication and DOI
+
+**Author:** Favour Ugochukwu Ohanugo
+
+[![DOI](https://img.shields.io/badge/DOI-10.13140%2FRG.2.2.28006.05447-blue)](https://doi.org/10.13140/RG.2.2.28006.05447)
+
+DOI: [10.13140/RG.2.2.28006.05447](https://doi.org/10.13140/RG.2.2.28006.05447)
+
 ### Skills
 
 
