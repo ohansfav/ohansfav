@@ -49,46 +49,28 @@ src="https://img.shields.io/twitch/status/kiara_ohans?logo=twitchsx&style=for-th
 
 ### GitHub Activity
 
-<p align="left">
-<a href="https://github.com/ohansfav?tab=overview"><img src="https://img.shields.io/badge/Contributions-View_GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub contributions" /></a>
-<a href="https://github.com/ohansfav?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-<a href="https://github.com/ohansfav?tab=stars"><img src="https://img.shields.io/badge/Starred_Repositories-Explore-FE7A16?style=for-the-badge&logo=github&logoColor=white" alt="Starred repositories" /></a>
+<p align="center">
+  <a href="https://github.com/ohansfav"><img src="assets/github-dashboard.svg" width="100%" alt="GitHub overview dashboard" /></a>
 </p>
 
 ### Top Languages
 
-<p align="left">
-<a href="https://github.com/ohansfav?tab=repositories&language=java"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java repositories" /></a>
-<a href="https://github.com/ohansfav?tab=repositories&language=python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python repositories" /></a>
-<a href="https://github.com/ohansfav?tab=repositories&language=c%2B%2B"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ repositories" /></a>
-<a href="https://github.com/ohansfav?tab=repositories&language=c%23"><img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# repositories" /></a>
-<a href="https://github.com/ohansfav?tab=repositories&language=javascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330" alt="JavaScript repositories" /></a>
+<p align="center">
+  <a href="https://github.com/ohansfav?tab=repositories"><img src="assets/language-showcase.svg" width="100%" alt="Technology showcase" /></a>
 </p>
 
 ### Top Repositories
 
-<table>
-<tr>
-<td width="50%" align="center">
-<strong><a href="https://github.com/ohansfav/php">PHP</a></strong><br />
-<a href="https://github.com/ohansfav/php"><img src="https://img.shields.io/badge/View_Repository-777BB4?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-<td width="50%" align="center">
-<strong><a href="https://github.com/ohansfav/projects">Projects</a></strong><br />
-<a href="https://github.com/ohansfav/projects"><img src="https://img.shields.io/badge/View_Repository-0891b2?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<strong><a href="https://github.com/ohansfav/JAVA-ASSIGNMENTS-">Java Assignments</a></strong><br />
-<a href="https://github.com/ohansfav/JAVA-ASSIGNMENTS-"><img src="https://img.shields.io/badge/View_Repository-ED8B00?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-<td width="50%" align="center">
-<strong><a href="https://github.com/ohansfav/Games">Games</a></strong><br />
-<a href="https://github.com/ohansfav/Games"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ohansfav?tab=repositories"><img src="assets/featured-repositories.svg" width="100%" alt="Featured repositories" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ohansfav/php"><img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP repository" /></a>
+  <a href="https://github.com/ohansfav/projects"><img src="https://img.shields.io/badge/Projects-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Projects repository" /></a>
+  <a href="https://github.com/ohansfav/JAVA-ASSIGNMENTS-"><img src="https://img.shields.io/badge/Java_Assignments-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java assignments" /></a>
+  <a href="https://github.com/ohansfav/Games"><img src="https://img.shields.io/badge/Games-181717?style=for-the-badge&logo=github&logoColor=white" alt="Games repository" /></a>
+</p>
 ### Support Me
 
 <ul style="list-style-type: none; margin: 0;">
